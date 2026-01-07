@@ -1,0 +1,1 @@
+var json_StartingPoint_4 = {"type":"FeatureCollection","name":"StartingPoint_4","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","Desc.":"Start Point"},"geometry":{"type":"Point","coordinates":[-78.514253795677405,35.994801814101152]}}]}
